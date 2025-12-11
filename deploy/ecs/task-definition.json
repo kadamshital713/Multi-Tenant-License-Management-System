@@ -1,0 +1,15 @@
+{
+  "family": "mlms-license-service",
+  "networkMode": "awsvpc",
+  "containerDefinitions": [
+    {
+      "name": "license-service",
+      "image": "REPLACE_WITH_IMAGE",
+      "essential": true,
+      "portMappings": [ { "containerPort": 80, "hostPort": 80 } ]
+    }
+  ],
+  "requiresCompatibilities": [ "FARGATE" ],
+  "cpu": "256",
+  "memory": "512"
+}
